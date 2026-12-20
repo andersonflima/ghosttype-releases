@@ -1,5 +1,90 @@
-# ghosttype-releases
+<p align="center">
+  <img src="assets/ghosttype.png" width="960" alt="GhostType — Seu assistente de IA para Mac. O mini Boo e o Boo lado a lado.">
+</p>
 
-Repositório público apenas para distribuição de binários do GhostType:
-releases do GitHub com o `.zip` assinado e o `appcast.xml` consumido pelo
-Sparkle. Nenhum código-fonte aqui.
+<p align="center">
+  Revise uma mensagem enquanto escreve ou chame o Boo para preparar uma resposta,<br>
+  pesquisar na web e organizar o seu dia.
+</p>
+
+<p align="center">
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.1.0/GhostType-1.1.0.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.1.0 para Mac em ZIP"></a>
+</p>
+
+<p align="center">
+  <strong>Mac com chip Apple (M1 ou mais recente) · macOS 15 ou posterior</strong><br>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/latest">Última versão e novidades</a> · <a href="#como-instalar">Como instalar</a> · <a href="#atalhos">Atalhos</a> · <a href="#privacidade">Privacidade</a>
+</p>
+
+## Revise com o mini Boo
+
+Escreva em um campo de texto compatível e faça uma pausa. O mini Boo aparece perto do cursor com uma sugestão. Para pedir uma revisão na hora, pressione <kbd>⌥</kbd> + <kbd>.</kbd> (Option + ponto).
+
+<p align="center">
+  <img src="assets/mini-boo.gif" width="640" alt="O mini Boo corrige a acentuação de uma pergunta. Ao receber o pedido “Deixe mais gentil”, sugere “Você poderia revisar o texto amanhã, por favor?” e mantém o original no campo.">
+</p>
+
+Peça um ajuste no próprio balão, como **“Deixe mais gentil”** ou **“Resuma em uma frase”**. Use as setas para comparar as versões. Escolha **Copiar** ou, quando disponível, **Aplicar**.
+
+## Converse com o Boo
+
+Abra o chat com <kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>G</kbd>. Conte o que precisa e para quem está escrevendo. Você pode continuar a conversa, copiar a resposta ou ouvi-la em português do Brasil ou inglês dos EUA.
+
+<p align="center">
+  <img src="assets/boo.gif" width="640" alt="No chat, o Boo transforma o pedido “Convide a equipe para um café às 10h” em “Que tal um café às 10h? Quem topa?”. A resposta oferece as opções Copiar e Ouvir.">
+</p>
+
+Em **Ações do Boo**, experimente um destes pedidos.
+
+| Para fazer isso | Experimente pedir |
+| --- | --- |
+| Preparar uma resposta | Selecione uma mensagem e peça “Responda agradecendo e confirme que vou participar.” |
+| Pesquisar na web | “Pesquise na web quais museus de São Paulo abrem aos domingos.” |
+| Criar um lembrete | “Me lembre de fazer uma pausa em 15 minutos.” |
+| Organizar a agenda | “Agende uma reunião amanhã às 15h.” |
+| Consultar a memória conectada | “Busque no vault por ideias de viagem.” |
+
+As animações são demonstrações com textos fictícios. Os recursos disponíveis dependem das permissões, dos serviços conectados e do app em uso.
+
+## Como instalar
+
+1. [Baixe o GhostType 1.1.0](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.1.0/GhostType-1.1.0.zip) e abra o arquivo ZIP.
+2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
+3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
+4. Volte à configuração inicial. Se o modelo ainda não estiver no Mac, clique em **Baixar**. Aguarde até que esteja pronto e clique em **Concluir**.
+
+**Faça o primeiro teste** no app Notas. Escreva `voce pode revisar o texto amanha?` e pressione <kbd>⌥</kbd> + <kbd>.</kbd>. Confira a sugestão no balão do mini Boo.
+
+### Escolha quando aplicar as sugestões
+
+Em **Ajustes → Geral**, a opção **Sugerir revisão ao pausar** vem ativada. Você pode mudar o tempo de espera ou usar só o atalho.
+
+**Aplicar correções automaticamente** e **Inserir gerações automaticamente** vêm desativadas. A segunda opção vale para respostas geradas com <kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>R</kbd> em campos compatíveis.
+
+**Inglês para agentes** vem ativado. Em chats de IA reconhecidos, inclusive no terminal, o Boo sugere em inglês os pedidos escritos em português. Você decide quando enviar. Desative essa opção para manter o idioma original.
+
+## Atalhos
+
+| Atalho | O que faz |
+| --- | --- |
+| <kbd>⌥</kbd> + <kbd>.</kbd> | Mostra uma sugestão de revisão. |
+| <kbd>⌥</kbd> + <kbd>T</kbd> | Traduz entre português e inglês. |
+| <kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>R</kbd> | Prepara uma resposta para o texto selecionado. |
+| <kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>G</kbd> | Abre o chat com o Boo. |
+| <kbd>Esc</kbd> | Cancela uma revisão em andamento. |
+
+**⌥** é a tecla Option e **⌘** é a tecla Command.
+
+Se o atalho de revisão não responder, confira as duas permissões do macOS e veja se **Pausar em todo lugar** está desligado em **Ajustes → Geral**. Teste no Notas para verificar se a dificuldade ocorre apenas em um app.
+
+## Privacidade
+
+- **Revisão local.** O Boo revisa o texto no Mac e ignora os campos que os apps identificam como senha. Ele reconhece pausas e atalhos sem guardar um histórico de teclas.
+- **Contexto da conversa.** Com sua permissão, o Boo pode ler mensagens próximas ao texto. Se ativar o aprendizado de estilo, você pode apagar os exemplos salvos no Mac em **Ajustes → Estilo**.
+- **Internet e memória.** Pesquisas, downloads e atualizações usam a internet. Se você conectar o Vault, pedidos e trechos selecionados podem ser enviados para consulta. O mini Boo só lê. No chat, o Boo pede confirmação antes de criar, alterar ou excluir notas. Digite `/vault` para ver as opções.
+
+## Atualizações
+
+A partir da versão 1.1.0, o GhostType verifica automaticamente se há novas versões. Para conferir agora, abra o menu do GhostType na barra de menus do Mac e escolha **Verificar atualizações…**.
+
+Se você usa a versão 1.0.2 ou anterior, siga as [instruções de instalação](#como-instalar) para fazer a primeira atualização manualmente.
