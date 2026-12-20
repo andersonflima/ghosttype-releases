@@ -5,5 +5,14 @@
     <link>https://github.com/andersonflima/ghosttype-releases</link>
     <description>Atualizações do GhostType</description>
     <language>pt-br</language>
+    <item>
+      <title>GhostType 1.1.0</title>
+      <pubDate>Sun, 20 Dec 2026 22:51:41 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>Revise textos com o mini Boo, peça ajustes na sugestão e consulte o assistente no chat. Para Macs com chip Apple e macOS 15 ou posterior.</description>
+      <enclosure url="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.1.0/GhostType-1.1.0.zip" sparkle:edSignature="lKLVFVDOe20/BbkDsxzaAX4pLFsWRCE1VGxgLnLQr2AFDVVQTNL7CHkOXbnkPSQue8avw3XacFaq4EHBPGGfCw==" length="15500198" type="application/octet-stream"/>
+    </item>
   </channel>
 </rss>
