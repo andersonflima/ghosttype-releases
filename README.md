@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.4.1/GhostType-1.4.1.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.4.1 para Mac em ZIP"></a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.0/GhostType-1.5.0.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.5.0 para Mac em ZIP"></a>
 </p>
 
 <p align="center">
@@ -20,7 +20,11 @@
 
 O mini Boo confere o campo de novo quando você cola, apaga, desfaz ou move o cursor. Se você continuar escrevendo, ele descarta a sugestão anterior.
 
-No WhatsApp para Mac, abra Ajustes → Geral no GhostType e ative “Usar mensagens visíveis na revisão do WhatsApp” para dar contexto à correção. Essa opção vem desligada. Até cinco mensagens visíveis da conversa atual servem como referência local. Se o aplicativo não identificar a conversa, a revisão usa só o rascunho.
+Em Ajustes → Contexto, escolha as referências dos dois Boos. No WhatsApp para Mac, o mini Boo pode consultar até cinco mensagens visíveis da conversa aberta. Em outros apps compatíveis, usa trechos próximos ao campo. Se o app não expõe o texto, use “Revisar com uma janela…” no menu do GhostType ou “Ler janela” no chat. A janela é escolhida a cada captura.
+
+Conecte o Vault em Geral e ative “Reutilizar resumos do Vault” em Contexto. Para lembrar decisões e preferências ditas no chat, ative “Salvar decisões e preferências que eu disser ao Boo”. Experimente “Prefiro respostas curtas”. Para guardar algo da janela ou da seleção, confira a prévia. Abra o chat e escolha Apps → Guardar contexto. Confira o resumo antes de salvar. Ele fica na nota “GhostType · Contextos do Boo”. A busca por assuntos relacionados acontece no Mac. O mini Boo apenas consulta essa memória.
+
+A última cópia de texto é opcional. A melhoria contextual aparece para revisão mesmo que a correção automática esteja ativada.
 
 Escreva em um campo de texto compatível e faça uma pausa. O mini Boo aparece perto do cursor com uma sugestão. Para pedir uma revisão na hora, pressione <kbd>⌥</kbd> + <kbd>.</kbd> (Option + ponto).
 
@@ -79,10 +83,10 @@ O Boo não executa o trecho nem compila o projeto inteiro. Confira a sugestão e
 
 Depois da instalação, o Boo pode liberar memória quando fica inativo. Na próxima revisão, ele carrega o modelo salvo no Mac sem precisar baixar os arquivos de novo.
 
-1. [Baixe o GhostType 1.4.1](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.4.1/GhostType-1.4.1.zip) e abra o arquivo ZIP.
+1. [Baixe o GhostType 1.5.0](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.0/GhostType-1.5.0.zip) e abra o arquivo ZIP.
 2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
 3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
-4. Volte à configuração inicial. Se o modelo ainda não estiver no Mac, clique em **Baixar**. Aguarde até que esteja pronto e clique em **Concluir**.
+4. Na primeira abertura, o GhostType baixa e verifica o modelo de escrita e os três especialistas. O download requer internet. Aguarde o modelo de escrita e clique em Concluir. Os demais podem terminar em segundo plano.
 
 Se o app avisar que não pode atualizar pelo local onde foi aberto, encerre o GhostType e repita os passos 1 e 2. No menu do Boo, use **Diagnóstico do mini Boo** para conferir se as permissões e os atalhos estão ativos.
 
@@ -90,7 +94,7 @@ O chat começa com as ações em duas colunas. Ao ler uma resposta longa, use a 
 
 O mini Boo e as sugestões ao pausar vêm ligados em todos os apps compatíveis. Você escolhe quando aplicar uma sugestão. No Terminal e no iTerm, selecione o trecho e use **⌥ + .** para revisar. A revisão ao pausar no terminal requer Ghostty com tmux e um prompt compatível.
 
-Em **Ajustes → Modelos**, escolha se quer usar o modelo de linguagem da Apple quando disponível. O download dos especialistas de código, raciocínio e visão é opcional. A visão usa apenas a janela que você escolhe em **Ler janela**. Sem esses modelos, o Boo continua com o modelo principal e a leitura de texto da janela.
+Acompanhe a instalação em Ajustes → Modelos. Qwen 2.5 Coder 3B, Qwen 3 4B e SmolVLM ocupam juntos cerca de 5,5 GB adicionais. O app reutiliza os arquivos no Mac e respeita os modelos que você desativar. A visão usa a janela que você escolher. O recurso da Apple depende da disponibilidade no sistema.
 
 **Faça o primeiro teste** no app Notas. Escreva `voce pode revisar o texto amanha?` e pressione <kbd>⌥</kbd> + <kbd>.</kbd>. Confira a sugestão no balão do mini Boo.
 
@@ -120,7 +124,7 @@ Se o atalho de revisão não responder, confira as duas permissões do macOS e v
 
 - **Revisão local.** O Boo revisa o texto no Mac e ignora os campos que os apps identificam como senha. Ele reconhece pausas e atalhos sem guardar um histórico de teclas.
 - **Contexto da conversa.** Com sua permissão, o Boo pode ler mensagens próximas ao texto. Se ativar o aprendizado de estilo, você pode apagar os exemplos salvos no Mac em **Ajustes → Estilo**.
-- **Internet e memória.** Pesquisas, downloads e atualizações usam a internet. Se você conectar o Vault, pedidos e trechos selecionados podem ser enviados para consulta. O mini Boo só lê. No chat, o Boo pede confirmação antes de criar, alterar ou excluir notas. Digite `/vault` para ver as opções.
+- **Internet e memória.** Pesquisas, downloads e atualizações usam a internet. Se você conectar o Vault, o pedido escrito no chat pode ser enviado para consulta. O mini Boo só lê. Se você ativar o salvamento de decisões e preferências, o Boo acrescenta resumos de declarações diretas à nota de contexto. As demais gravações pedem confirmação. Digite `/vault` para ver as opções.
 
 ## Atualizações
 
