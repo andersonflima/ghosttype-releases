@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.5.3 para Mac em ZIP"></a><br>
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.zip">Baixar ZIP</a> · <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.tar">Baixar TAR</a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.4/GhostType-1.5.4.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.5.4 para Mac em ZIP"></a><br>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.4/GhostType-1.5.4.zip">Baixar ZIP</a> · <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.4/GhostType-1.5.4.tar">Baixar TAR</a>
 </p>
 
 <p align="center">
@@ -82,6 +82,23 @@ Em tarefas com várias etapas, confira cada prévia. Se uma etapa falhar, o Boo 
 
 As animações são demonstrações com textos fictícios. Os recursos disponíveis dependem das permissões, dos serviços conectados e do app em uso.
 
+## Integrações e bots temporários
+
+No chat do Boo grande, descreva a tarefa e a fonte. Confira cada prévia antes de aceitar.
+
+| Pedido | Resultado |
+| --- | --- |
+| “Crie código em Python para a API no Vault do projeto Exemplo.” | O Boo procura uma especificação no Vault conectado. Confira o destino para receber um cliente de leitura em Python, JavaScript ou Swift. |
+| “Crie um bot para o Mail que avise sobre faturas a cada 5 minutos por 1 hora.” | O bot procura o termo no texto acessível da janela quando o Mail está em primeiro plano. |
+| “Monitore https://api.exemplo.com/status a cada 5 minutos por 30 minutos.” | Após a confirmação, o bot compara as respostas de leitura e avisa sobre mudanças. Use o endereço público do seu serviço. |
+| “Meus bots” ou “Parar bots” | Veja os bots deste Mac ou encerre todos. Em **Atividade do Boo** você pode parar um de cada vez. |
+
+Para a consulta ao Vault, use uma nota com título como “API Exemplo” e uma linha como `GET https://api.exemplo.com/status`. Use uma URL de leitura sem credenciais, parâmetros ou fragmentos. A primeira confirmação consulta o Vault. A segunda mostra o destino. O código de exemplo é copiável e não roda automaticamente.
+
+Os bots de apps dependem da Acessibilidade e das permissões de contexto. Eles acompanham apenas o texto que o app expõe na janela em primeiro plano neste Mac. Isso vale também para WhatsApp e Telegram. Para apps ausentes, como o Outlook num Mac sem o aplicativo, o Boo oferece uma consulta à documentação pública. Ler a janela não conecta contas, não dá acesso a outro computador e não permite enviar mensagens.
+
+Os bots de API fazem consultas GET em HTTPS público com IPv4, sem credenciais. As regras temporárias rodam localmente e são descartadas ao encerrar. Até quatro bots podem ficar ativos por até 24 horas enquanto o GhostType estiver aberto. Ative os avisos do macOS em **Atividade do Boo** para receber notificações.
+
 ## Desenvolvimento com o Boo
 
 Selecione uma função no editor e abra o chat com **⌘⌥G**. Peça “Corrija esse código e explique o erro” ou “Crie testes para os casos de borda”. Para começar do zero, escolha **Desenvolvimento → Gerar código** e descreva o que a função deve fazer.
@@ -103,7 +120,7 @@ O Boo não executa o trecho nem compila o projeto inteiro. Confira a sugestão e
 
 Depois da instalação, o Boo pode liberar memória quando fica inativo. Na próxima revisão, ele carrega o modelo salvo no Mac sem precisar baixar os arquivos de novo.
 
-1. Baixe o GhostType 1.5.3 em [ZIP](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.zip) ou [TAR](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.tar). Clique duas vezes no arquivo para extrair o app. Para extrair o TAR pelo Terminal, execute `tar -xf GhostType-1.5.3.tar` na pasta do download.
+1. Baixe o GhostType 1.5.4 em [ZIP](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.4/GhostType-1.5.4.zip) ou [TAR](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.4/GhostType-1.5.4.tar). Clique duas vezes no arquivo para extrair o app. Para extrair o TAR pelo Terminal, execute `tar -xf GhostType-1.5.4.tar` na pasta do download.
 2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
 3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
 4. Na primeira abertura, o GhostType baixa e verifica o modelo de escrita e os três especialistas. O download requer internet. Aguarde o modelo de escrita e clique em Concluir. Os demais podem terminar em segundo plano.
