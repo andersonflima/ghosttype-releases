@@ -6,6 +6,15 @@
     <description>Atualizações do GhostType</description>
     <language>pt-br</language>
     <item>
+      <title>GhostType 1.2.0</title>
+      <pubDate>Mon, 21 Dec 2026 00:16:56 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>O Boo organiza explicações e código, prepara convites e permite confirmar cada ação de uma sequência. Para Macs com chip Apple e macOS 15 ou posterior.</description>
+      <enclosure url="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.2.0/GhostType-1.2.0.zip" sparkle:edSignature="rv9tLl9UzO1t0pCeh/SzS6iVY0dTdx3ys1Z2QkAaZlJpTg/oNtVnRTNG+trcG6vaY484aSAaBXLh6lFYu2XEBw==" length="15645952" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GhostType 1.1.0</title>
       <pubDate>Sun, 20 Dec 2026 22:51:41 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
