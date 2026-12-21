@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.4.0/GhostType-1.4.0.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.4.0 para Mac em ZIP"></a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.4.1/GhostType-1.4.1.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.4.1 para Mac em ZIP"></a>
 </p>
 
 <p align="center">
@@ -17,6 +17,10 @@
 </p>
 
 ## Revise com o mini Boo
+
+O mini Boo confere o campo de novo quando você cola, apaga, desfaz ou move o cursor. Se você continuar escrevendo, ele descarta a sugestão anterior.
+
+No WhatsApp para Mac, abra Ajustes → Geral no GhostType e ative “Usar mensagens visíveis na revisão do WhatsApp” para dar contexto à correção. Essa opção vem desligada. Até cinco mensagens visíveis da conversa atual servem como referência local. Se o aplicativo não identificar a conversa, a revisão usa só o rascunho.
 
 Escreva em um campo de texto compatível e faça uma pausa. O mini Boo aparece perto do cursor com uma sugestão. Para pedir uma revisão na hora, pressione <kbd>⌥</kbd> + <kbd>.</kbd> (Option + ponto).
 
@@ -75,7 +79,7 @@ O Boo não executa o trecho nem compila o projeto inteiro. Confira a sugestão e
 
 Depois da instalação, o Boo pode liberar memória quando fica inativo. Na próxima revisão, ele carrega o modelo salvo no Mac sem precisar baixar os arquivos de novo.
 
-1. [Baixe o GhostType 1.4.0](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.4.0/GhostType-1.4.0.zip) e abra o arquivo ZIP.
+1. [Baixe o GhostType 1.4.1](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.4.1/GhostType-1.4.1.zip) e abra o arquivo ZIP.
 2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
 3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
 4. Volte à configuração inicial. Se o modelo ainda não estiver no Mac, clique em **Baixar**. Aguarde até que esteja pronto e clique em **Concluir**.

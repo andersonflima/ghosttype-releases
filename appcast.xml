@@ -6,6 +6,15 @@
     <description>Atualizações do GhostType</description>
     <language>pt-br</language>
     <item>
+      <title>GhostType 1.4.1</title>
+      <pubDate>Mon, 21 Dec 2026 04:48:01 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>O mini Boo volta a conferir o rascunho após edições, colagens e mudanças no cursor. Em Ajustes → Geral, você pode incluir mensagens visíveis do WhatsApp na revisão. A leitura de janelas preserva melhor a ordem dos textos.</description>
+      <enclosure url="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.4.1/GhostType-1.4.1.zip" sparkle:edSignature="E23eh1z1HA3kxNO3zjxPxjSmrSDzK7g9EqzwbwYXn32TY0pw4zx6mlPJlKBekRWj1KZlPSLQQWlcB0UxoUBbDw==" length="17018796" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GhostType 1.4.0</title>
       <pubDate>Mon, 21 Dec 2026 03:37:05 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
