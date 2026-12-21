@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.1/GhostType-1.5.1.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.5.1 para Mac em ZIP"></a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.2/GhostType-1.5.2.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.5.2 para Mac em ZIP"></a>
 </p>
 
 <p align="center">
@@ -33,9 +33,11 @@ Escreva em um campo de texto compatível e faça uma pausa. O mini Boo aparece p
   <img src="assets/mini-boo-conversa.png" width="396" alt="O mini Boo explica a acentuação e mantém o texto corrigido separado da resposta.">
 </p>
 
-Converse no campo ao lado do mini Boo. A sugestão fica acima. Experimente “Por que você mudou isso?”, depois “Deixe mais gentil” e “Agora mais curto”. Uma explicação fica separada do rascunho. Use as setas para rever a conversa e escolha **Copiar** ou, quando disponível, **Aplicar**.
+Converse no campo ao lado do mini Boo. A sugestão fica acima. Experimente “Por que você mudou isso?”, depois “Deixe mais gentil” e “Agora mais curto”. Uma explicação fica separada do rascunho. Use as setas para rever a conversa.
 
-No menu **…**, escolha entre perguntar e editar, peça uma tradução ou veja próximos passos. **Continuar no Boo maior** leva só o rascunho da versão escolhida. Nenhuma mensagem é enviada automaticamente. A conversa do mini Boo é temporária e termina quando você fecha a sugestão.
+Na barra flutuante, **Copiar** copia o trecho selecionado ou todo o texto exibido e mantém a conversa aberta. Ao lado, **Encurtar** e **Deixar mais cordial** criam uma nova versão sem apagar o pedido que você está digitando. Confira o resultado e escolha **Aplicar** quando o campo permitir.
+
+Abra o menu **…** para ver as 16 ações. Você pode simplificar, ajustar o tom, organizar em tópicos, adaptar para e-mail ou mensagem e traduzir para inglês, português ou espanhol. Em **Analisar**, peça uma explicação das mudanças, uma avaliação do tom ou sugestões de próximos passos. **Continuar no Boo maior** leva só o rascunho da versão escolhida. Nenhuma mensagem é enviada automaticamente. A conversa do mini Boo é temporária e termina quando você fecha a sugestão.
 
 ## Converse com o Boo
 
@@ -86,7 +88,7 @@ O Boo não executa o trecho nem compila o projeto inteiro. Confira a sugestão e
 
 Depois da instalação, o Boo pode liberar memória quando fica inativo. Na próxima revisão, ele carrega o modelo salvo no Mac sem precisar baixar os arquivos de novo.
 
-1. [Baixe o GhostType 1.5.1](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.1/GhostType-1.5.1.zip) e abra o arquivo ZIP.
+1. [Baixe o GhostType 1.5.2](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.2/GhostType-1.5.2.zip) e abra o arquivo ZIP.
 2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
 3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
 4. Na primeira abertura, o GhostType baixa e verifica o modelo de escrita e os três especialistas. O download requer internet. Aguarde o modelo de escrita e clique em Concluir. Os demais podem terminar em segundo plano.
