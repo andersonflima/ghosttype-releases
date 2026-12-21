@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.2/GhostType-1.5.2.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.5.2 para Mac em ZIP"></a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.5.3 para Mac em ZIP"></a>
 </p>
 
 <p align="center">
@@ -22,7 +22,21 @@ O mini Boo confere o campo de novo quando você cola, apaga, desfaz ou move o cu
 
 Em Ajustes → Contexto, escolha as referências dos dois Boos. No WhatsApp para Mac, o mini Boo pode consultar até cinco mensagens visíveis da conversa aberta. Em outros apps compatíveis, usa trechos próximos ao campo. Se o app não expõe o texto, use “Revisar com uma janela…” no menu do GhostType ou “Ler janela” no chat. A janela é escolhida a cada captura.
 
-Conecte o Vault em Geral e ative “Reutilizar resumos do Vault” em Contexto. Para lembrar decisões e preferências ditas no chat, ative “Salvar decisões e preferências que eu disser ao Boo”. Experimente “Prefiro respostas curtas”. Para guardar algo da janela ou da seleção, confira a prévia. Abra o chat e escolha Apps → Guardar contexto. Confira o resumo antes de salvar. Ele fica na nota “GhostType · Contextos do Boo”. A busca por assuntos relacionados acontece no Mac. O mini Boo apenas consulta essa memória.
+### Como conectar o Vault
+
+Em **Ajustes → Geral → Memória**, escolha uma das duas opções.
+
+- **Login web** · Clique em **Entrar com Tesus** e conclua o login no navegador. O GhostType usa a mesma página do Tesus Desktop e configura o Vault da conta autorizada. O Tesus pode enviar um aviso de vínculo por e-mail.
+- **Manual · URL e token** · Confirme o endereço HTTPS do seu Vault e salve o token nas Chaves do Mac. A configuração de versões anteriores continua disponível.
+
+<p align="center">
+  <img src="assets/vault-login.png" width="400" alt="Login web pelo navegador nos ajustes de Memória.">
+  <img src="assets/vault-manual.png" width="400" alt="Configuração manual com endereço e token nos ajustes de Memória.">
+</p>
+
+O método em uso aparece acima do seletor. Abrir outra aba ou cancelar o login preserva a conexão em uso. **Testar conexão** verifica o acesso. Desconectar o login web remove a credencial web deste Mac e mantém a configuração manual salva.
+
+Para usar a memória, ative “Reutilizar resumos do Vault” em Contexto. Para lembrar decisões e preferências ditas no chat, ative “Salvar decisões e preferências que eu disser ao Boo”. Experimente “Prefiro respostas curtas”. Para guardar algo da janela ou da seleção, confira a prévia. Abra o chat e escolha Apps → Guardar contexto. Confira o resumo antes de salvar. Ele fica na nota “GhostType · Contextos do Boo”. A busca por assuntos relacionados acontece no Mac. O mini Boo apenas consulta essa memória.
 
 A última cópia de texto é opcional. A melhoria contextual aparece para revisão mesmo que a correção automática esteja ativada.
 
@@ -88,7 +102,7 @@ O Boo não executa o trecho nem compila o projeto inteiro. Confira a sugestão e
 
 Depois da instalação, o Boo pode liberar memória quando fica inativo. Na próxima revisão, ele carrega o modelo salvo no Mac sem precisar baixar os arquivos de novo.
 
-1. [Baixe o GhostType 1.5.2](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.2/GhostType-1.5.2.zip) e abra o arquivo ZIP.
+1. [Baixe o GhostType 1.5.3](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.zip) e abra o arquivo ZIP.
 2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
 3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
 4. Na primeira abertura, o GhostType baixa e verifica o modelo de escrita e os três especialistas. O download requer internet. Aguarde o modelo de escrita e clique em Concluir. Os demais podem terminar em segundo plano.

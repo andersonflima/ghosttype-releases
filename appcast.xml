@@ -6,6 +6,15 @@
     <description>Atualizações do GhostType</description>
     <language>pt-br</language>
     <item>
+      <title>GhostType 1.5.3</title>
+      <pubDate>Mon, 21 Dec 2026 14:13:34 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>Conecte o Vault pelo navegador com o login do Tesus Desktop. O modo manual com URL e token continua disponível e sua configuração anterior é preservada.</description>
+      <enclosure url="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.zip" sparkle:edSignature="ermEpCTOmePTHehaOeAUCrZtZentl+xkpr1Vld7up6B3akIfEAYXXZ5ME/D1RcTyQg2dS20zsTCTIU1v2gegDg==" length="17192708" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GhostType 1.5.2</title>
       <pubDate>Mon, 21 Dec 2026 12:45:27 GMT</pubDate>
       <sparkle:version>12</sparkle:version>
