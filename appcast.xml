@@ -6,6 +6,15 @@
     <description>Atualizações do GhostType</description>
     <language>pt-br</language>
     <item>
+      <title>GhostType 1.3.0</title>
+      <pubDate>Mon, 21 Dec 2026 01:18:22 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>O Boo gera e revisa código, sugere melhorias e cria testes. Confira sintaxe e estilo no Mac pelo menu Código, sem executar o trecho. Para Macs com chip Apple e macOS 15 ou posterior.</description>
+      <enclosure url="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.3.0/GhostType-1.3.0.zip" sparkle:edSignature="k45F0/+mBjCZnL6jetutKnIbKAr9d+QiBdK20NwyO1TOWFUmbX303OYeX+q1DikDnxF4cSwqmXYjI50walSLBQ==" length="15696667" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GhostType 1.2.0</title>
       <pubDate>Mon, 21 Dec 2026 00:16:56 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
