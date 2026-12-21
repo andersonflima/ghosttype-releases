@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.1.0/GhostType-1.1.0.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.1.0 para Mac em ZIP"></a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.2.0/GhostType-1.2.0.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.2.0 para Mac em ZIP"></a>
 </p>
 
 <p align="center">
@@ -31,24 +31,32 @@ Peça um ajuste no próprio balão, como **“Deixe mais gentil”** ou **“Res
 Abra o chat com <kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>G</kbd>. Conte o que precisa e para quem está escrevendo. Você pode continuar a conversa, copiar a resposta ou ouvi-la em português do Brasil ou inglês dos EUA.
 
 <p align="center">
-  <img src="assets/boo.gif" width="640" alt="No chat, o Boo transforma o pedido “Convide a equipe para um café às 10h” em “Que tal um café às 10h? Quem topa?”. A resposta oferece as opções Copiar e Ouvir.">
+  <img src="assets/boo.gif" width="640" alt="Ao receber “Convide a equipe para um café às 10h”, o Boo pergunta o dia e o canal. Depois de receber o endereço, mostra a prévia do e-mail com o evento em anexo.">
 </p>
 
-Em **Ações do Boo**, experimente um destes pedidos.
+**Convide a equipe para um café às 10h.** O Boo pergunta o dia e mostra os canais disponíveis. Com **Convite .ics**, ele prepara um e-mail com o evento em anexo. Você envia pelo app de e-mail. Com **Só na agenda**, o evento fica no seu calendário.
+
+Em conversas compatíveis, confira o nome da conversa antes de inserir ou enviar a mensagem. O Boo só aciona **Enviar** após sua confirmação e se reconhecer o campo vazio e o botão de envio. Se o destino não puder ser identificado, use **Outro app** para escolher a conversa no compartilhamento do Mac. O Boo informa se acionou o botão, sem garantir a entrega.
+
+O chat amplia a área de leitura ao responder. Use **Copiar código** para copiar apenas o trecho que interessa. No menu **Ações** de uma resposta, escolha **Enviar por…** ou **Sugerir próximos passos**. As sugestões aparecem no editor para você revisar.
+
+### Pedidos para experimentar
 
 | Para fazer isso | Experimente pedir |
 | --- | --- |
 | Preparar uma resposta | Selecione uma mensagem e peça “Responda agradecendo e confirme que vou participar.” |
 | Pesquisar na web | “Pesquise na web quais museus de São Paulo abrem aos domingos.” |
 | Criar um lembrete | “Me lembre de fazer uma pausa em 15 minutos.” |
-| Organizar a agenda | “Agende uma reunião amanhã às 15h.” |
+| Organizar a agenda e preparar um convite | “Agende uma reunião amanhã às 15h e convide a equipe.” |
 | Consultar a memória conectada | “Busque no vault por ideias de viagem.” |
+
+Em tarefas com várias etapas, confira cada prévia. Se uma etapa falhar, o Boo interrompe a sequência.
 
 As animações são demonstrações com textos fictícios. Os recursos disponíveis dependem das permissões, dos serviços conectados e do app em uso.
 
 ## Como instalar
 
-1. [Baixe o GhostType 1.1.0](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.1.0/GhostType-1.1.0.zip) e abra o arquivo ZIP.
+1. [Baixe o GhostType 1.2.0](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.2.0/GhostType-1.2.0.zip) e abra o arquivo ZIP.
 2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
 3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
 4. Volte à configuração inicial. Se o modelo ainda não estiver no Mac, clique em **Baixar**. Aguarde até que esteja pronto e clique em **Concluir**.
