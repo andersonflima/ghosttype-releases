@@ -8,12 +8,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.2.0/GhostType-1.2.0.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.2.0 para Mac em ZIP"></a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.3.0/GhostType-1.3.0.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.3.0 para Mac em ZIP"></a>
 </p>
 
 <p align="center">
   <strong>Mac com chip Apple (M1 ou mais recente) · macOS 15 ou posterior</strong><br>
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/latest">Última versão e novidades</a> · <a href="#como-instalar">Como instalar</a> · <a href="#atalhos">Atalhos</a> · <a href="#privacidade">Privacidade</a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/latest">Última versão e novidades</a> · <a href="#desenvolvimento-com-o-boo">Desenvolvimento</a> · <a href="#como-instalar">Como instalar</a> · <a href="#atalhos">Atalhos</a> · <a href="#privacidade">Privacidade</a>
 </p>
 
 ## Revise com o mini Boo
@@ -54,9 +54,26 @@ Em tarefas com várias etapas, confira cada prévia. Se uma etapa falhar, o Boo 
 
 As animações são demonstrações com textos fictícios. Os recursos disponíveis dependem das permissões, dos serviços conectados e do app em uso.
 
+## Desenvolvimento com o Boo
+
+Selecione uma função no editor e abra o chat com **⌘⌥G**. Peça “Corrija esse código e explique o erro” ou “Crie testes para os casos de borda”. Para começar do zero, escolha **Desenvolvimento → Gerar código** e descreva o que a função deve fazer.
+
+O Boo separa a verificação do trecho original da sugestão de IA. Para conferir o resultado, escolha **Código → Verificar sintaxe e estilo** no bloco da resposta. Experimente `/lint js const total = ;` para ver um diagnóstico local.
+
+| Linguagem | Verificação local |
+| --- | --- |
+| JavaScript | Sintaxe em modo script, sem módulos ou JSX |
+| JSON | Validade do documento |
+| Swift | Análise sintática, sem checagem de tipos |
+| Python 3 | Compilação em memória, sem importar os pacotes do trecho |
+
+Swift e Python requerem as ferramentas de linha de comando da Apple ou o Xcode no local padrão. O lint básico aponta mistura de espaços e tabulações na indentação, espaços finais e linhas longas. Para outras linguagens, cole a mensagem do compilador ou do linter e peça uma explicação.
+
+O Boo não executa o trecho nem compila o projeto inteiro. Confira a sugestão e rode os testes do projeto antes de usar o código. Para entrar diretamente no fluxo local de desenvolvimento, use `/código`, `/corrigir`, `/revisar`, `/diagnóstico`, `/testes` ou `/lint`. Esse fluxo não consulta o vault. Evite colar segredos.
+
 ## Como instalar
 
-1. [Baixe o GhostType 1.2.0](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.2.0/GhostType-1.2.0.zip) e abra o arquivo ZIP.
+1. [Baixe o GhostType 1.3.0](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.3.0/GhostType-1.3.0.zip) e abra o arquivo ZIP.
 2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
 3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
 4. Volte à configuração inicial. Se o modelo ainda não estiver no Mac, clique em **Baixar**. Aguarde até que esteja pronto e clique em **Concluir**.
