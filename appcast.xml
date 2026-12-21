@@ -6,6 +6,15 @@
     <description>Atualizações do GhostType</description>
     <language>pt-br</language>
     <item>
+      <title>GhostType 1.5.1</title>
+      <pubDate>Mon, 21 Dec 2026 11:02:19 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>Converse com o mini Boo ao lado do campo. Pergunte sobre a sugestão ou peça ajustes em sequência. O menu de ações permite continuar com o rascunho no Boo maior.</description>
+      <enclosure url="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.1/GhostType-1.5.1.zip" sparkle:edSignature="RkLjl/FXbdp4qf11AeWHivHat+Krl56NcSAnU7vpjpm2eLUQtLjyATGZw4TwSbb0GkYv2vzwg9aDCtqsx/6WCg==" length="17115712" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GhostType 1.5.0</title>
       <pubDate>Mon, 21 Dec 2026 10:12:10 GMT</pubDate>
       <sparkle:version>10</sparkle:version>

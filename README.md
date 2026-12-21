@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.0/GhostType-1.5.0.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.5.0 para Mac em ZIP"></a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.1/GhostType-1.5.1.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.5.1 para Mac em ZIP"></a>
 </p>
 
 <p align="center">
@@ -29,10 +29,13 @@ A última cópia de texto é opcional. A melhoria contextual aparece para revis�
 Escreva em um campo de texto compatível e faça uma pausa. O mini Boo aparece perto do cursor com uma sugestão. Para pedir uma revisão na hora, pressione <kbd>⌥</kbd> + <kbd>.</kbd> (Option + ponto).
 
 <p align="center">
-  <img src="assets/mini-boo.gif" width="640" alt="O mini Boo corrige a acentuação de uma pergunta. Ao receber o pedido “Deixe mais gentil”, sugere “Você poderia revisar o texto amanhã, por favor?” e mantém o original no campo.">
+  <img src="assets/mini-boo-sugestao.png" width="396" alt="Correção sugerida acima do campo de conversa, ao lado do mini Boo.">
+  <img src="assets/mini-boo-conversa.png" width="396" alt="O mini Boo explica a acentuação e mantém o texto corrigido separado da resposta.">
 </p>
 
-Peça um ajuste no próprio balão, como **“Deixe mais gentil”** ou **“Resuma em uma frase”**. Use as setas para comparar as versões. Escolha **Copiar** ou, quando disponível, **Aplicar**.
+Converse no campo ao lado do mini Boo. A sugestão fica acima. Experimente “Por que você mudou isso?”, depois “Deixe mais gentil” e “Agora mais curto”. Uma explicação fica separada do rascunho. Use as setas para rever a conversa e escolha **Copiar** ou, quando disponível, **Aplicar**.
+
+No menu **…**, escolha entre perguntar e editar, peça uma tradução ou veja próximos passos. **Continuar no Boo maior** leva só o rascunho da versão escolhida. Nenhuma mensagem é enviada automaticamente. A conversa do mini Boo é temporária e termina quando você fecha a sugestão.
 
 ## Converse com o Boo
 
@@ -83,7 +86,7 @@ O Boo não executa o trecho nem compila o projeto inteiro. Confira a sugestão e
 
 Depois da instalação, o Boo pode liberar memória quando fica inativo. Na próxima revisão, ele carrega o modelo salvo no Mac sem precisar baixar os arquivos de novo.
 
-1. [Baixe o GhostType 1.5.0](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.0/GhostType-1.5.0.zip) e abra o arquivo ZIP.
+1. [Baixe o GhostType 1.5.1](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.1/GhostType-1.5.1.zip) e abra o arquivo ZIP.
 2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
 3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
 4. Na primeira abertura, o GhostType baixa e verifica o modelo de escrita e os três especialistas. O download requer internet. Aguarde o modelo de escrita e clique em Concluir. Os demais podem terminar em segundo plano.
@@ -96,7 +99,7 @@ O mini Boo e as sugestões ao pausar vêm ligados em todos os apps compatíveis.
 
 Acompanhe a instalação em Ajustes → Modelos. Qwen 2.5 Coder 3B, Qwen 3 4B e SmolVLM ocupam juntos cerca de 5,5 GB adicionais. O app reutiliza os arquivos no Mac e respeita os modelos que você desativar. A visão usa a janela que você escolher. O recurso da Apple depende da disponibilidade no sistema.
 
-**Faça o primeiro teste** no app Notas. Escreva `voce pode revisar o texto amanha?` e pressione <kbd>⌥</kbd> + <kbd>.</kbd>. Confira a sugestão no balão do mini Boo.
+**Faça o primeiro teste** no app Notas. Escreva `voce pode revisar o texto amanha?` e pressione <kbd>⌥</kbd> + <kbd>.</kbd>. Confira a sugestão acima do campo do mini Boo.
 
 ### Escolha quando aplicar as sugestões
 
