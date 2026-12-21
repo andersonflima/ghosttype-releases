@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.3.0/GhostType-1.3.0.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.3.0 para Mac em ZIP"></a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.3.1/GhostType-1.3.1.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.3.1 para Mac em ZIP"></a>
 </p>
 
 <p align="center">
@@ -73,7 +73,9 @@ O Boo não executa o trecho nem compila o projeto inteiro. Confira a sugestão e
 
 ## Como instalar
 
-1. [Baixe o GhostType 1.3.0](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.3.0/GhostType-1.3.0.zip) e abra o arquivo ZIP.
+Depois da instalação, o Boo pode liberar memória quando fica inativo. Na próxima revisão, ele carrega o modelo salvo no Mac sem precisar baixar os arquivos de novo.
+
+1. [Baixe o GhostType 1.3.1](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.3.1/GhostType-1.3.1.zip) e abra o arquivo ZIP.
 2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
 3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
 4. Volte à configuração inicial. Se o modelo ainda não estiver no Mac, clique em **Baixar**. Aguarde até que esteja pronto e clique em **Concluir**.
