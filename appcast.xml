@@ -6,6 +6,15 @@
     <description>Atualizações do GhostType</description>
     <language>pt-br</language>
     <item>
+      <title>GhostType 1.5.4</title>
+      <pubDate>Mon, 21 Dec 2026 16:42:59 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.5.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>Crie integrações com uma API descrita no Vault e acompanhe mudanças em janelas ou APIs públicas com bots temporários. Revise a fonte e o prazo antes de ativar.</description>
+      <enclosure url="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.4/GhostType-1.5.4.zip" sparkle:edSignature="qGJPMezc+Qn4wY/tu13K5+CI9dl3I7PsLwUZPLBi5Dk7sdYmWULbr70QEZoT9tU9fdMdr9sdIaLKsBvX+WVOAA==" length="17262830" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GhostType 1.5.3</title>
       <pubDate>Mon, 21 Dec 2026 14:13:34 GMT</pubDate>
       <sparkle:version>13</sparkle:version>
