@@ -8,7 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.5.3 para Mac em ZIP"></a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.5.3 para Mac em ZIP"></a><br>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.zip">Baixar ZIP</a> · <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.tar">Baixar TAR</a>
 </p>
 
 <p align="center">
@@ -102,7 +103,7 @@ O Boo não executa o trecho nem compila o projeto inteiro. Confira a sugestão e
 
 Depois da instalação, o Boo pode liberar memória quando fica inativo. Na próxima revisão, ele carrega o modelo salvo no Mac sem precisar baixar os arquivos de novo.
 
-1. [Baixe o GhostType 1.5.3](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.zip) e abra o arquivo ZIP.
+1. Baixe o GhostType 1.5.3 em [ZIP](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.zip) ou [TAR](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.3/GhostType-1.5.3.tar). Clique duas vezes no arquivo para extrair o app. Para extrair o TAR pelo Terminal, execute `tar -xf GhostType-1.5.3.tar` na pasta do download.
 2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
 3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
 4. Na primeira abertura, o GhostType baixa e verifica o modelo de escrita e os três especialistas. O download requer internet. Aguarde o modelo de escrita e clique em Concluir. Os demais podem terminar em segundo plano.
