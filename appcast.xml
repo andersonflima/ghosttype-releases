@@ -6,6 +6,15 @@
     <description>Atualizações do GhostType</description>
     <language>pt-br</language>
     <item>
+      <title>GhostType 1.4.0</title>
+      <pubDate>Mon, 21 Dec 2026 03:37:05 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>O mini Boo acompanha o mouse e mostra a sugestão ao lado dele, inclusive em tela cheia. O menu indica as permissões pendentes. Em Ajustes, escolha modelos locais para código, raciocínio e visão. Abra o app pela pasta Aplicativos.</description>
+      <enclosure url="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.4.0/GhostType-1.4.0.zip" sparkle:edSignature="ImigF8oBNQzJdJnI0PhwlQToWEsv6MbWxWRLofxVaXOql66X3e1BGHQyLWoCCQIVpOIa7oW0AE8RbET9es7wAA==" length="16998056" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GhostType 1.3.1</title>
       <pubDate>Mon, 21 Dec 2026 02:16:32 GMT</pubDate>
       <sparkle:version>7</sparkle:version>

@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.3.1/GhostType-1.3.1.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.3.1 para Mac em ZIP"></a>
+  <a href="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.4.0/GhostType-1.4.0.zip"><img src="assets/baixar.png" width="240" alt="Baixar GhostType 1.4.0 para Mac em ZIP"></a>
 </p>
 
 <p align="center">
@@ -75,10 +75,18 @@ O Boo não executa o trecho nem compila o projeto inteiro. Confira a sugestão e
 
 Depois da instalação, o Boo pode liberar memória quando fica inativo. Na próxima revisão, ele carrega o modelo salvo no Mac sem precisar baixar os arquivos de novo.
 
-1. [Baixe o GhostType 1.3.1](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.3.1/GhostType-1.3.1.zip) e abra o arquivo ZIP.
+1. [Baixe o GhostType 1.4.0](https://github.com/andersonflima/ghosttype-releases/releases/download/v1.4.0/GhostType-1.4.0.zip) e abra o arquivo ZIP.
 2. Arraste **GhostType** para **Aplicativos** e abra o app por essa pasta. Se já tiver uma versão aberta, encerre-a pelo ícone na barra de menus antes de substituí-la.
 3. Em **Ajustes do Sistema → Privacidade e Segurança**, ative **Acessibilidade** para o GhostType ler e editar campos compatíveis e **Monitoramento de Entrada** para reconhecer atalhos e pausas. Reabra o app se o macOS pedir.
 4. Volte à configuração inicial. Se o modelo ainda não estiver no Mac, clique em **Baixar**. Aguarde até que esteja pronto e clique em **Concluir**.
+
+Se o app avisar que não pode atualizar pelo local onde foi aberto, encerre o GhostType e repita os passos 1 e 2. No menu do Boo, use **Diagnóstico do mini Boo** para conferir se as permissões e os atalhos estão ativos.
+
+O chat começa com as ações em duas colunas. Ao ler uma resposta longa, use a seta para baixo para voltar à última mensagem.
+
+O mini Boo e as sugestões ao pausar vêm ligados em todos os apps compatíveis. Você escolhe quando aplicar uma sugestão. No Terminal e no iTerm, selecione o trecho e use **⌥ + .** para revisar. A revisão ao pausar no terminal requer Ghostty com tmux e um prompt compatível.
+
+Em **Ajustes → Modelos**, escolha se quer usar o modelo de linguagem da Apple quando disponível. O download dos especialistas de código, raciocínio e visão é opcional. A visão usa apenas a janela que você escolhe em **Ler janela**. Sem esses modelos, o Boo continua com o modelo principal e a leitura de texto da janela.
 
 **Faça o primeiro teste** no app Notas. Escreva `voce pode revisar o texto amanha?` e pressione <kbd>⌥</kbd> + <kbd>.</kbd>. Confira a sugestão no balão do mini Boo.
 
