@@ -6,6 +6,15 @@
     <description>Atualizações do GhostType</description>
     <language>pt-br</language>
     <item>
+      <title>GhostType 1.5.6</title>
+      <pubDate>Tue, 22 Dec 2026 06:28:06 GMT</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.5.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>Corrige o microfone do painel de voz: o app agora carrega a permissão de captura de áudio exigida pelo macOS para apps notarizados, e o ditado com o Boo volta a funcionar.</description>
+      <enclosure url="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.6/GhostType-1.5.6.zip" sparkle:edSignature="3KU9FuuN5UEb+RU1m8jYIkBWJQVmTuR+rX8P9o4KMSC1fZ8dnbB1sHQqi8/FGvj4OvKy6UNxN1DcIOBTFXCXAg==" length="17286033" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GhostType 1.5.5</title>
       <pubDate>Tue, 22 Dec 2026 05:23:07 GMT</pubDate>
       <sparkle:version>15</sparkle:version>
