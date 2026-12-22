@@ -6,6 +6,15 @@
     <description>Atualizações do GhostType</description>
     <language>pt-br</language>
     <item>
+      <title>GhostType 1.5.5</title>
+      <pubDate>Tue, 22 Dec 2026 05:23:07 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.5.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>Crie um bot temporário para acompanhar a conversa visível do WhatsApp e preparar rascunhos de resposta. O Boo nunca envia; você revisa e envia. A área de transferência usada na colagem fica restrita a este Mac.</description>
+      <enclosure url="https://github.com/andersonflima/ghosttype-releases/releases/download/v1.5.5/GhostType-1.5.5.zip" sparkle:edSignature="4IJe2V06ex3SrCXC5uTZvSM0kqswJOgWNYR2JWfHP7FEYrh2HCdxfVj8BCjR/UadxMDhDA8d3qRRrZqc8i2AAg==" length="17285947" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GhostType 1.5.4</title>
       <pubDate>Mon, 21 Dec 2026 16:42:59 GMT</pubDate>
       <sparkle:version>14</sparkle:version>
